@@ -4,7 +4,7 @@
 
 ## Product Judgment
 
-I chose this problem because finding a church after a move is a slow, personal search, and the tools for it are weak. Search engines return lists of names and addresses. They say little about what makes a church feel like home: worship style, beliefs, whether there are people at your stage of life, and practical details like parking or childcare. I thought AI could help by turning a newcomer's priorities into a short, explained list of places worth visiting.
+I first chose this problem based off of a personal experience I had when I moved to South Bend for the first time. I desperately wanted a community like I had in Cincinnati, but I spent so much time going to and meeting people at different churches. It took me a lot of time and effort to find somewhere that aligned with my values and what I want in my life, and I made the assumption that this happens o other people in other places! I built something for myself, but for all types of people out there of different denominations and religions to find the place that they can meet God with other people. Right now, search engines return lists of names and addresses. They say little about what makes a church feel like home: worship style, beliefs, whether there are people at your stage of life, and practical details like parking or childcare. I thought AI could help by turning a newcomer's priorities into a short, explained list of places worth visiting.
 
 My understanding of the AI role changed a lot. At first I pictured the AI doing all the matching, so I described the prototype as "Working AI via API" and treated it as a black box that read the questionnaire and returned churches. Peer review and my own tests showed that this didn't work. Results stayed the same no matter what a user said mattered, and a Baptist-only search returned Catholic churches. That pushed me to separate two kinds of decisions. **Non-negotiables** like denomination and language should be hard, predictable rules that a user can count on. **Softer, fuzzier fit** is where AI might help later. In the end, I prioritized trust over cleverness. A match that ignores someone's non-negotiables is worse than no match.
 
@@ -19,8 +19,7 @@ I built Gatherwell mostly with AI tools. Replit Agent wrote and edited the code.
 **Where my judgment mattered:**
 - When I asked Claude for help with my Replit fixes, it produced one long prompt covering every issue. I rejected that and asked for six smaller prompts, so Replit would make one change at a time and I could check each before moving on.
 - When I asked for "hypothetical values" to fill my test table, I kept them labeled "Predicted, not yet tested" instead of presenting them as real results. I later replaced them with results from running the matching code.
-
-Both decisions came from the same principle: what I hand in should describe what the product actually does.
+- I also judged a lot of the color schemes, the questionnaire questions, the font, and different GitHub inputs. 
 
 ## Risks and Trade-offs
 
@@ -55,7 +54,7 @@ The safeguard I implemented targets the most dangerous failure: presenting guess
 
 ## Entrepreneurial Learning
 
-The biggest lesson is that an AI product's claims need the same evidence as its features. AI tools made building fast, but they also made it easy to describe the product as more capable than it was. I only caught that gap because the actual code was checked against my documentation before I submitted. For any venture, including my ESTEEM capstone, I now want to be precise about what is functional, what is simulated, and what is planned, especially when talking to users, partners, or investors.
+The biggest lesson that I learned was the speed at which we could build something that matters. Without AI, I could never do this because I didn't have the skills to do it. Now, the possibilities are truly endless. There is no limit to what someone can build and how fast they can build it. It's really impressive when you stop to think about it. This will change the world and make everyone an entrepreneur. 
 
 The second lesson is that the most valuable part of Gatherwell turned out not to be "AI." It was clear rules for non-negotiables, honest handling of missing information, and explanations a user can check. AI should be added where rules break down, such as interpreting free-text answers, not as a label on the whole product.
 
