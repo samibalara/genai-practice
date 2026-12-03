@@ -6,22 +6,13 @@
 
 **Author:** Sami Balara · ESTEEM, University of Notre Dame
 
-## Final Project Documents
-
-- 📄 **[Final Product Requirements Document (prd-final.md)](prd-final.md)**
-- 📝 **[Implementation and Ethics Write-Up (implementation-ethics.md)](implementation-ethics.md)**
-- 🎥 **[Demo Video](#demo-video)**
-- ✅ Checkpoint materials: [Peer feedback response](#show-how-i-used-peer-feedback) · [Test results and before-and-after](#evaluate-the-revised-prototype) · [Risk response](#address-one-concrete-risk) · [AI-use disclosure](#ai-use-disclosure)
-
 ## Demo Video
 
-**[Watch the Gatherwell demo on Google Drive](https://drive.google.com/file/d/18rWAMzH8TNn_ZZT3qlZPshJX6E-pnMgH/view?usp=sharing)**
+**[Watch the Gatherwell demo on Google Drive]([https://drive.google.com/file/d/18rWAMzH8TNn_ZZT3qlZPshJX6E-pnMgH/view?usp=sharing](https://drive.google.com/file/d/1WM8xbxi9cWFyAeFoJkgFQ5R9okM5SKaZ/view?usp=sharing))**
 
 ## How to Open the Prototype
 
 **Live prototype:** https://church-match-prototype.replit.app
-
-No account or login is needed. Preferences are saved only in your own browser.
 
 1. Open the link and click **Find My Church**.
 2. Answer the 5 core questions (denomination, worship style, distance, language, service time) and mark how much each matters: **Must have**, **Prefer**, **Doesn't matter**, or **Still figuring it out**. Optional extra questions appear under **Answer more questions to refine my matches**.
